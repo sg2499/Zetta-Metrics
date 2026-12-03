@@ -51,7 +51,7 @@ export default function MathPathPage() {
                 <MagneticLink href="#tour" className="btn-primary px-7 py-4 text-sm">
                   Tour the platform <ArrowRight size={16} />
                 </MagneticLink>
-                <MagneticLink href="/contact" className="btn-secondary px-7 py-4 text-sm">
+                <MagneticLink href="/services" className="btn-secondary px-7 py-4 text-sm">
                   Build something like this
                 </MagneticLink>
               </div>
@@ -236,7 +236,7 @@ export default function MathPathPage() {
                 The business side runs <span className="gradient-text">on the same platform.</span>
               </>
             }
-            description="Billing, collections, follow-ups and the daily cash count, run from the same platform as the classroom."
+            description="New admissions, monthly billing, UPI, bank and counter payments, follow-ups and WhatsApp receipts to parents, run from the same platform as the classroom."
           />
           <div className="mt-14">
             <PaymentsFlow />
@@ -251,7 +251,7 @@ export default function MathPathPage() {
           <SectionHeader
             eyebrow="Under the hood"
             title="What the platform does."
-            description="The mechanics that make it trustworthy enough to run MathPath's program every day, and its Annual Competition once a year."
+            description="From the classroom to the fee desk to the parent's phone: the mechanics that make it trustworthy enough to run MathPath every day, and its Annual Competition once a year."
           />
           <div className="mt-14 grid items-stretch gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {product.highlights.map((h, i) => (
@@ -280,12 +280,12 @@ export default function MathPathPage() {
               <div className="min-w-0 flex-1">
                 <h2 className="section-title">Want a platform like this for your institution?</h2>
                 <p className="mt-4 text-base leading-7" style={{ color: "var(--text-secondary)" }}>
-                  The MathPath Platform is private to MathPath&apos;s students, but the approach behind it isn&apos;t. Tell us about the process you want to turn into software.
+                  The MathPath Platform is private to MathPath&apos;s students, but the way we built it isn&apos;t. Share your requirements, get an estimate, and we build it from scratch once you approve.
                 </p>
               </div>
               <div className="flex shrink-0 flex-wrap gap-3">
-                <MagneticLink href="/contact" className="btn-primary whitespace-nowrap px-7 py-4 text-sm">
-                  Talk to us <ArrowRight size={16} />
+                <MagneticLink href="/services" className="btn-primary whitespace-nowrap px-7 py-4 text-sm">
+                  How we build <ArrowRight size={16} />
                 </MagneticLink>
                 <MagneticLink href="/products/krama" className="btn-secondary whitespace-nowrap px-7 py-4 text-sm">
                   See Krama

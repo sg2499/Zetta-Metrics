@@ -53,7 +53,7 @@ export default function Home() {
               </h1>
               <Reveal immediate delay={0.35}>
                 <p className="mt-6 max-w-xl leading-[1.65]" style={{ color: "var(--text-secondary)", fontSize: "clamp(1.02rem, 2.5vh, 1.2rem)" }}>
-                  Zetta Metrics builds Ed-Tech platforms and workflow software for institutions that still run on spreadsheets, paper and follow-ups. One already runs an entire abacus program, from the first practice sheet to the fee desk.
+                  Zetta Metrics designs and builds education software from scratch. You share the requirements, we give you an estimate, and we build only after you approve it, all the way to launch. One platform we built already runs an entire abacus program, from the first practice sheet to the parent's WhatsApp receipt.
                 </p>
               </Reveal>
               <Reveal immediate delay={0.45}>
@@ -61,8 +61,8 @@ export default function Home() {
                   <MagneticLink href="/contact" className="btn-primary px-7 py-4 text-sm">
                     Talk to us <ArrowRight size={16} />
                   </MagneticLink>
-                  <MagneticLink href="/products" className="btn-secondary px-7 py-4 text-sm">
-                    Explore our products
+                  <MagneticLink href="/services" className="btn-secondary px-7 py-4 text-sm">
+                    How we build for you
                   </MagneticLink>
                 </div>
               </Reveal>
@@ -72,8 +72,8 @@ export default function Home() {
                     What we build
                   </span>
                   {[
-                    { icon: GraduationCap, label: "Ed-Tech platforms" },
-                    { icon: Workflow, label: "Workflow automation" },
+                    { icon: GraduationCap, label: "End-to-end Ed-Tech software" },
+                    { icon: Workflow, label: "Built from scratch" },
                   ].map(({ icon: Icon, label }) => (
                     <span key={label} className="focus-chip">
                       <Icon size={14} strokeWidth={2.2} style={{ color: "var(--accent)" }} />
@@ -255,14 +255,14 @@ export default function Home() {
               <div className="relative">
                 <h2 className="section-title">Still running a core process on spreadsheets and follow-ups?</h2>
                 <p className="mt-5 text-base leading-7 sm:text-lg" style={{ color: "var(--text-secondary)" }}>
-                  Tell us how it works today. We&apos;ll tell you plainly whether it&apos;s a fit for what we build, and what it would take.
+                  Tell us how it works today. We&apos;ll tell you plainly whether it&apos;s a fit, then write up the requirements and an estimate. We build only after you approve.
                 </p>
                 <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
                   <MagneticLink href="/contact" className="btn-primary px-7 py-4 text-sm">
                     Talk to us <ArrowRight size={16} />
                   </MagneticLink>
-                  <MagneticLink href="/company" className="btn-secondary px-7 py-4 text-sm">
-                    About Zetta Metrics
+                  <MagneticLink href="/services" className="btn-secondary px-7 py-4 text-sm">
+                    How a project runs
                   </MagneticLink>
                 </div>
               </div>

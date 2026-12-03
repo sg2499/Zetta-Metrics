@@ -1,19 +1,19 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { BellRing, CalendarCheck2, CreditCard, FileText, SlidersHorizontal } from "lucide-react";
+import { BellRing, CreditCard, FileText, MessageCircle, SlidersHorizontal } from "lucide-react";
 import { useSafeReducedMotion } from "@/components/motion/useSafeReducedMotion";
 
 /**
- * How fees move through the MathPath Platform, from setup to the day's close.
+ * How fees move through the MathPath Platform, from setup to the parent's receipt.
  * A five-step flow; each step lists what the product actually does there.
  */
 const steps = [
   { icon: SlidersHorizontal, title: "Set up fees", points: ["Fee structures per centre", "Business details and numbering", "Every change on record"] },
-  { icon: FileText, title: "Bill monthly", points: ["Drafts ready on the 1st", "Review, then release", "Advances and no-fee students handled"] },
-  { icon: CreditCard, title: "Collect", points: ["At the counter with a receipt", "Online, from the student's Fees tab", "Pay links parents can open"] },
-  { icon: BellRing, title: "Follow up", points: ["In-app reminders", "Promises to pay tracked", "Unusual activity flagged"] },
-  { icon: CalendarCheck2, title: "Close the day", points: ["Quick Pay at the desk", "A cash count to close", "Reports and expenses roll up"] },
+  { icon: FileText, title: "Admit and bill", points: ["New Admission in one invoice", "Monthly drafts, reviewed then released", "Books and kits tracked with the invoice"] },
+  { icon: CreditCard, title: "Collect", points: ["Counter, online, UPI and bank", "A receipt for every payment", "Money paid ahead is held for the next invoice"] },
+  { icon: BellRing, title: "Follow up", points: ["Follow-ups for what is still due", "Promises to pay tracked", "Unusual activity flagged"] },
+  { icon: MessageCircle, title: "Tell parents", points: ["Receipts and updates on WhatsApp", "A message log of everything sent", "Nothing sent by hand"] },
 ];
 
 export default function PaymentsFlow() {

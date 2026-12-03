@@ -2,12 +2,13 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight, Mail, Phone } from "lucide-react";
 import { LinkedinIcon } from "@/components/BrandIcons";
-import { brand, products } from "@/lib/content";
+import { brand, products, registrations } from "@/lib/content";
 import SectionGlow from "@/components/sections/SectionGlow";
 
 const footerLinks = {
   Company: [
     { label: "Home", href: "/" },
+    { label: "Services", href: "/services" },
     { label: "Company", href: "/company" },
     { label: "Contact", href: "/contact" },
   ],
@@ -33,7 +34,7 @@ export default function Footer() {
               <Image src="/logo-wordmark.png" alt="Zetta Metrics" width={1307} height={461} quality={100} className="h-14 w-auto rounded-md sm:h-16" />
             </Link>
             <p className="mt-4 text-[0.68rem] font-semibold uppercase leading-none" style={{ color: "var(--text-muted)", letterSpacing: "0.28em" }}>
-              Engineering outcomes that matter
+              Education software, end to end
             </p>
             <p className="mt-5 text-sm leading-7" style={{ color: "var(--text-secondary)" }}>
               {brand.shortPositioning}
@@ -103,6 +104,13 @@ export default function Footer() {
             <p className="mt-1">
               <span className="font-semibold" style={{ color: "var(--text-secondary)" }}>CIN</span>{" "}
               <span className="font-mono">{brand.cin}</span>
+            </p>
+            <p>
+              <span className="font-semibold" style={{ color: "var(--text-secondary)" }}>DPIIT-recognised startup</span>{" "}
+              <span className="font-mono">{registrations.dpiit.number}</span>
+              {" · "}
+              <span className="font-semibold" style={{ color: "var(--text-secondary)" }}>Udyam</span>{" "}
+              <span className="font-mono">{registrations.udyam.number}</span>
             </p>
             <p>
               <span className="font-semibold" style={{ color: "var(--text-secondary)" }}>Registered office</span>{" "}

@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Zetta Metrics",
     short_name: "Zetta Metrics",
-    description: "Ed-Tech platforms and workflow software.",
+    description: "End-to-end education software, built from scratch.",
     start_url: "/",
     display: "standalone",
     background_color: "#050b14",

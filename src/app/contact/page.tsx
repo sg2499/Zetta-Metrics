@@ -9,12 +9,12 @@ import CompanyDetails from "@/components/sections/CompanyDetails";
 import SectionHeader from "@/components/sections/SectionHeader";
 import Reveal from "@/components/motion/Reveal";
 
-const subjects = ["A process to automate", "Our products", "Partnership or investment", "Careers", "Something else"];
+const subjects = ["Build education software for us", "A process to automate", "Our products", "Partnership or investment", "Careers", "Something else"];
 
 const nextSteps = [
   { title: "It reaches the founders", detail: "No ticket queue. Your message goes straight to the people who build the product." },
   { title: "We reply personally", detail: "With straight answers to your questions, not a brochure." },
-  { title: "If it fits, we map it together", detail: "A working session on how the process runs today, and what the system should look like." },
+  { title: "If it fits, we map it together", detail: "A requirements session on how the work runs today. Then a written estimate, and we build only after you approve it." },
 ];
 
 function Field({ label, children }: { label: string; children: React.ReactNode }) {
@@ -93,7 +93,7 @@ export default function ContactPage() {
                 Tell us how the work runs <span className="gradient-text">today.</span>
               </>
             }
-            description="A process you want automated, a question about our products, or a partnership. Tell us what you need and we'll get back to you personally."
+            description="Software you want built, a process you want automated, a question about our products, or a partnership. Tell us what you need and we'll get back to you personally."
           />
 
           <div className="mt-14 grid items-stretch gap-8 lg:grid-cols-[0.85fr_1.15fr]">

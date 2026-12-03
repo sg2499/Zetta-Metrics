@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Zetta Metrics: Ed-Tech platforms and workflow software";
+export const alt = "Zetta Metrics: end-to-end education software";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -97,7 +97,7 @@ export default async function Image() {
             color: "#a3b1c2",
           }}
         >
-          Ed-Tech platforms &amp; workflow software
+          End-to-end education software
         </div>
       </div>
     ),

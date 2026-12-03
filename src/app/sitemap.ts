@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/products",
     "/products/mathpath",
     "/products/krama",
+    "/services",
     "/company",
     "/contact",
   ];

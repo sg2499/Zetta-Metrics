@@ -15,6 +15,9 @@ import {
   ListChecks,
   Lock,
   MapPin,
+  MessageCircle,
+  CalendarClock,
+  Send,
   Medal,
   Network,
   Receipt,
@@ -34,15 +37,14 @@ export const brand = {
   name: "Zetta Metrics",
   legalName: "Zetta Metrics Technologies Private Limited",
   email: "shaileshgupta@zetta-metrics.com",
-  phones: ["7980919518", "9831684229"],
+  phones: ["7980919518", "7980918759"],
   github: "https://github.com/sg2499",
   linkedin: "https://www.linkedin.com/company/zetta-metrics/",
   positioning:
-    "Zetta Metrics builds Ed-Tech platforms and workflow software for institutions that still run on spreadsheets, paper and follow-ups. Every system we ship gives each role its own workspace, decides its rules on the server, and keeps a record of every decision. The MathPath Platform runs a live abacus program end to end. Krama, our platform for CBSE and ICSE schools, is next.",
+    "Zetta Metrics designs and builds education software from scratch, from the first requirement to the day it goes live. We take your brief, give you an estimate, and start building only once you approve it. Every system gives each role its own workspace, decides its rules on the server, and keeps a record of every decision. The MathPath Platform, which runs a live abacus program end to end, is built this way. Krama, our platform for CBSE and ICSE schools, is next.",
   shortPositioning:
-    "Ed-Tech platforms and workflow software for institutions ready to stop running on spreadsheets.",
+    "End-to-end education software, built from scratch: requirements, estimate, approval, build and launch.",
   location: "Kolkata, India. Building for clients anywhere.",
-  // As registered with the Ministry of Corporate Affairs (ROC Kolkata II).
   cin: "U62011WR2026PTC295956",
   incorporated: "10 August 2026",
   registeredOffice: [
@@ -51,6 +53,28 @@ export const brand = {
     "North 24 Parganas, Rajarhat",
     "West Bengal 700136, India",
   ],
+};
+
+// Company registrations. Only identifiers that are public by design are shown;
+// PAN, TAN and the raw certificates are available to clients on request.
+export const registrations = {
+  dpiit: {
+    number: "DIPP293130",
+    issued: "16 November 2026",
+    validUntil: "9 August 2036",
+    sector: "Education Technology",
+    verifyUrl: "https://www.startupindia.gov.in",
+    certificate: "/documents/Zetta-Metrics-DPIIT-Recognition.pdf",
+  },
+  udyam: {
+    number: "UDYAM-WB-14-0325654",
+    type: "Micro enterprise",
+    activity: "Services",
+    verifyUrl: "https://udyamregistration.gov.in/Udyam_Verify.aspx",
+  },
+  mca: {
+    verifyUrl: "https://www.mca.gov.in",
+  },
 };
 
 export const founders = [
@@ -132,12 +156,12 @@ export const products = [
   {
     slug: "mathpath",
     name: "MathPath Platform",
-    tagline: "One platform for MathPath's entire abacus program: practice, assessments, competitions and fees.",
+    tagline: "One platform for MathPath's entire abacus program: practice, assessments, competitions, fees and parent updates.",
     status: "live" as const,
     statusLabel: "Live",
     eyebrow: "Built for MathPath",
     summary:
-      "MathPath teaches abacus and mental maths across five modules, from Young Learners to the Master Module. The MathPath Platform runs all of it: daily practice sheets from MathPath's own curriculum, readiness checks and level assessments, competition mock exams, the Annual Competition itself, and the fee desk behind the centres. Ranks, MathCoins and a reward store keep students practising every day.",
+      "MathPath teaches abacus and mental maths across five modules, from Young Learners to the Master Module. The MathPath Platform runs all of it: daily practice sheets from MathPath's own curriculum, readiness checks and level assessments, competition mock exams, the Annual Competition itself, the fee desk behind the centres, and WhatsApp updates to parents. Ranks, MathCoins and a reward store keep students practising every day.",
     icon: LayoutDashboard,
     // The road to MathPath's Annual Competition: practice, then the event itself.
     competitionPath: [
@@ -207,7 +231,43 @@ export const products = [
         icon: Banknote,
         title: "The fee desk, built in",
         detail:
-          "Fee setup, monthly billing, invoices and receipts, counter and online payments, advances, follow-ups, expenses, and a cash count to close each day.",
+          "Fee setup, monthly billing, invoices and receipts, counter, online, UPI and bank payments, money held for the next invoice, follow-ups and expenses, all in the same platform as the classroom.",
+      },
+      {
+        icon: GraduationCap,
+        title: "New Admission, in one invoice",
+        detail:
+          "Registration, the first month's fee, the level's book and the free kit are raised together when the payment is received, and the invoice date becomes the admission date.",
+      },
+      {
+        icon: Receipt,
+        title: "UPI and bank payments, matched to invoices",
+        detail:
+          "Payments made with the UPI QR or bank details are found from the note on the payment, ticked against the invoice, recorded with their reference, and each gets its own receipt.",
+      },
+      {
+        icon: Boxes,
+        title: "Books and kits, queued and counted",
+        detail:
+          "Level books and kits are tracked as stock, and a book queue shows what each new admission still needs handed over.",
+      },
+      {
+        icon: MessageCircle,
+        title: "WhatsApp for parents",
+        detail:
+          "Receipts and updates reach parents on WhatsApp, and every message sent is kept in a message log the admin can check.",
+      },
+      {
+        icon: CalendarClock,
+        title: "Scheduled assessments and mocks",
+        detail:
+          "Assessments and mock exams can be scheduled ahead of time, so a paper opens when it is meant to and not a minute earlier.",
+      },
+      {
+        icon: Send,
+        title: "Parent reports, published on purpose",
+        detail:
+          "A student's report reaches the parent only when it is published, so what a family sees has been looked at first.",
       },
       {
         icon: FileSpreadsheet,
@@ -360,11 +420,14 @@ export const mathpathWorkspaces = [
     icon: LayoutDashboard,
     title: "The whole program, from one control centre",
     summary:
-      "Curriculum, people, assessments, competitions, fees and reports. Today's approvals and dues sit on the first screen, beside a live view of who is online.",
-    points: ["Learning Path Studio across all five modules", "Payments: billing, collections and day close", "Performance Reports over any 7, 30 or 90 days"],
+      "Curriculum, people, assessments, competitions, fees, parent messaging and reports. Today's approvals and dues sit on the first screen, beside a live view of who is online.",
+    points: ["Learning Path Studio across all five modules", "Payments: admissions, billing, collections and follow-ups", "WhatsApp updates to parents, with a message log"],
     screens: [
       shot("admin-dashboard", "Control Centre", "Dashboard", 1920, 1090),
-      shot("admin-payments", "Payments", "Payments", 1920, 1165),
+      shot("payments-home", "Payments Home", "Payments", 1568, 710),
+      shot("payments-invoices", "Invoices", "Invoices", 1568, 710),
+      shot("payments-admission", "New Admission", "New Admission", 1568, 710),
+      shot("payments-upi-bank", "UPI And Bank Payments", "Collections", 1568, 710),
       shot("admin-reports", "Performance Reports", "Reports", 1920, 1000),
       shot("admin-curriculum", "Learning Path Studio", "Learning Path", 1920, 1120),
     ],
@@ -409,6 +472,8 @@ export const capabilities = [
   { icon: PenLine, label: "Part and method marks" },
   { icon: Banknote, label: "Fees and payments" },
   { icon: Receipt, label: "Invoices and receipts" },
+  { icon: MessageCircle, label: "WhatsApp parent updates" },
+  { icon: CalendarClock, label: "Scheduled assessments" },
   { icon: Gift, label: "Ranks and rewards" },
   { icon: ScrollText, label: "Report cards" },
   { icon: Database, label: "Audit trails" },
@@ -476,7 +541,7 @@ export const automationAreas = [
     icon: Banknote,
     title: "Fees and payments",
     before: "Cash in a drawer, paper receipts, and a notebook of who still owes.",
-    after: "Invoices, receipts, online payments and follow-ups, with the day closed out properly.",
+    after: "Invoices, receipts, UPI and online payments, follow-ups and WhatsApp updates to parents, all in one place.",
   },
   {
     icon: Lock,

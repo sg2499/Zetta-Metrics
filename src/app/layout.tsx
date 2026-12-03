@@ -29,11 +29,11 @@ const fraunces = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.zetta-metrics.com"),
   title: {
-    default: "Zetta Metrics | Ed-Tech Platforms & Workflow Software",
+    default: "Zetta Metrics | End-to-End Education Software",
     template: "%s | Zetta Metrics",
   },
   description:
-    "Zetta Metrics builds Ed-Tech platforms and workflow software, including the MathPath Platform and Krama, for institutions ready to stop running on spreadsheets, paper and follow-ups.",
+    "Zetta Metrics designs and builds education software from scratch, from requirements and estimate to launch and support. Builders of the MathPath Platform and Krama.",
   keywords: [
     "Zetta Metrics",
     "SaaS",
@@ -55,14 +55,14 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://www.zetta-metrics.com",
     siteName: "Zetta Metrics",
-    title: "Zetta Metrics | Ed-Tech Platforms & Workflow Software",
+    title: "Zetta Metrics | End-to-End Education Software",
     description:
-      "Ed-Tech platforms and workflow software. The MathPath Platform is live; Krama is next, on the same foundation.",
+      "Education software built from scratch, end to end. The MathPath Platform is live; Krama is next.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zetta Metrics | Ed-Tech Platforms & Workflow Software",
-    description: "Ed-Tech platforms and workflow software, for institutions done doing things by hand.",
+    title: "Zetta Metrics | End-to-End Education Software",
+    description: "Education software built from scratch: requirements, estimate, approval, build and launch.",
   },
   robots: {
     index: true,
@@ -78,7 +78,7 @@ const organizationJsonLd = {
   url: "https://www.zetta-metrics.com",
   logo: "https://www.zetta-metrics.com/logo-mark.png",
   description:
-    "Zetta Metrics builds Ed-Tech platforms and workflow software for institutions ready to stop running on spreadsheets, paper and follow-ups.",
+    "Zetta Metrics designs and builds education software from scratch, from requirements and estimate to launch and support.",
   foundingDate: "2026-08-10",
   identifier: { "@type": "PropertyValue", propertyID: "CIN", value: "U62011WR2026PTC295956" },
   address: {

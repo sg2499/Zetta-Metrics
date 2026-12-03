@@ -6,6 +6,7 @@ import { brand, founders, companyPillars } from "@/lib/content";
 import { GithubIcon, LinkedinIcon } from "@/components/BrandIcons";
 import SectionGlow from "@/components/sections/SectionGlow";
 import CompanyDetails from "@/components/sections/CompanyDetails";
+import Registrations from "@/components/sections/Registrations";
 import SectionHeader from "@/components/sections/SectionHeader";
 import IconBadge from "@/components/sections/IconBadge";
 import Reveal from "@/components/motion/Reveal";
@@ -14,12 +15,12 @@ import ScrollLitText from "@/components/motion/ScrollLitText";
 
 export const metadata: Metadata = {
   title: "Company",
-  description: "Zetta Metrics Technologies Private Limited: who we are, how we work, and what we have built.",
+  description: "Zetta Metrics Technologies Private Limited: a DPIIT-recognised startup that builds education software end to end, with its registrations and the people behind it.",
 };
 
 const milestones = [
-  { mark: "2026", title: "Incorporated in Kolkata", detail: "Incorporated on 10 August 2026, with one conviction: the processes institutions depend on deserve real software, not another spreadsheet.", href: "/contact", cta: "Work with us" },
-  { mark: "Live", title: "The MathPath Platform", detail: "Runs MathPath's abacus program end to end: practice, assessments, the Annual Competition, ranks, rewards and fees.", href: "/products/mathpath", cta: "See the platform" },
+  { mark: "2026", title: "Incorporated in Kolkata", detail: "Incorporated on 10 August 2026 and recognised as a startup by DPIIT, with one conviction: the processes institutions depend on deserve real software, not another spreadsheet.", href: "/services", cta: "How we build" },
+  { mark: "Live", title: "The MathPath Platform", detail: "Runs MathPath's abacus program end to end: practice, assessments, the Annual Competition, ranks, rewards, fees and WhatsApp updates to parents.", href: "/products/mathpath", cta: "See the platform" },
   { mark: "Next", title: "Krama", detail: "A learning platform for CBSE and ICSE schools, Classes 5–10. In development, with its core already working.", href: "/products/krama", cta: "See what's built" },
 ];
 
@@ -41,10 +42,10 @@ export default function CompanyPage() {
             <Reveal immediate>
               <p className="eyebrow mb-5">Company</p>
               <h1 className="font-display text-[2.9rem] font-extrabold leading-[1.02] tracking-[-0.045em] sm:text-6xl lg:text-[4.6rem]" style={{ color: "var(--text-primary)" }}>
-                We build the systems institutions <span className="gradient-text">run on.</span>
+                We build education software <span className="gradient-text">end to end.</span>
               </h1>
               <p className="mt-7 max-w-2xl text-base leading-8 sm:text-lg" style={{ color: "var(--text-secondary)" }}>
-                {brand.legalName} builds Ed-Tech platforms and workflow software. We start from how the work runs today, engineer it as reusable building blocks, and ship it to real users, so every product starts further ahead than the last.
+                {brand.legalName} designs and builds education software from scratch. We take your requirements, give you an estimate, and build only after you approve it, through to launch and support. Everything starts from how the work runs today, so each platform fits the people who use it.
               </p>
             </Reveal>
             <Reveal immediate delay={0.1}>
@@ -91,7 +92,7 @@ export default function CompanyPage() {
             className="text-center font-display text-[2rem] font-extrabold leading-[1.12] tracking-[-0.035em] sm:text-5xl"
             style={{ color: "var(--text-primary)" }}
             segments={[
-              { text: "Turn the manual processes institutions depend on into software that is" },
+              { text: "Take the manual work institutions depend on, and build it as software that is" },
               { text: "intelligent, auditable, and built to last.", accent: true },
             ]}
           />
@@ -122,6 +123,21 @@ export default function CompanyPage() {
                 </div>
               </Reveal>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Registrations */}
+      <section className="relative overflow-hidden py-24">
+        <SectionGlow blobs={[{ size: 460, top: "0%", left: "-10%", color: "secondary" }]} />
+        <div className="container-custom">
+          <SectionHeader
+            eyebrow="Registrations and recognition"
+            title={<>A registered company, <span className="gradient-text">and easy to verify.</span></>}
+            description="Each registration below carries its public number and a link to check it with the issuing authority."
+          />
+          <div className="mt-14">
+            <Registrations />
           </div>
         </div>
       </section>
@@ -191,9 +207,9 @@ export default function CompanyPage() {
             <div className="cta-panel relative flex flex-col items-start gap-8 overflow-hidden p-10 sm:p-14 md:flex-row md:items-center md:justify-between">
               <SectionGlow blobs={[{ size: 420, top: "-40%", right: "-5%", color: "primary" }]} />
               <div className="min-w-0 flex-1">
-                <h2 className="section-title">Have a process that should run itself?</h2>
+                <h2 className="section-title">Have a program that deserves real software?</h2>
                 <p className="mt-4 text-base leading-7" style={{ color: "var(--text-secondary)" }}>
-                  Tell us how it works today. Product questions and partnerships are welcome too.
+                  Share your requirements and we will come back with an estimate. Product questions and partnerships are welcome too.
                 </p>
               </div>
               <MagneticLink href="/contact" className="btn-primary shrink-0 whitespace-nowrap px-7 py-4 text-sm">
