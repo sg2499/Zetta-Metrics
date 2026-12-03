@@ -148,7 +148,7 @@ export const companyPillars = [
     icon: ShieldCheck,
     title: "Built for daily use, not a demo",
     summary:
-      "A teacher between classes, a student on a phone, an admin closing the day. We design for them, and security ships in version one.",
+      "A teacher between classes, a student on a phone, an admin chasing dues. We design for them, and security ships in version one.",
   },
 ];
 
